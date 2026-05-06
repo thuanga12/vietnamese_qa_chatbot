@@ -1,0 +1,4 @@
+﻿question,answer,predicted_answer
+chào,"Chào bạn, mình có thể hỗ trợ gì cho bạn?",chào
+sản phẩm có bảo hành không,Dạ sản phẩm được bảo hành theo chính sách của cửa hàng.,sn phm có bo hành không
+transformer là gì,Transformer là kiến trúc học sâu sử dụng cơ chế attention để xử lý dữ liệu dạng chuỗi.,transformer là g

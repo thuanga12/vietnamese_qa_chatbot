@@ -1,0 +1,21 @@
+﻿question,answer
+chào,"Chào bạn, mình có thể hỗ trợ gì cho bạn?"
+xin chào,"Chào bạn, mình là chatbot hỏi đáp tiếng Việt."
+hello,"Xin chào, mình có thể giúp gì cho bạn?"
+bạn là ai,Mình là chatbot hỏi đáp tiếng Việt sử dụng mô hình Transformer.
+chatbot này dùng mô hình gì,Chatbot này sử dụng mô hình ViT5/T5 đã được fine-tune trên dữ liệu hội thoại tiếng Việt.
+transformer là gì,Transformer là kiến trúc học sâu sử dụng cơ chế attention để xử lý dữ liệu dạng chuỗi.
+fine-tuning là gì,Fine-tuning là quá trình huấn luyện tiếp một mô hình đã học trước trên dữ liệu cụ thể.
+học sâu là gì,Học sâu là một nhánh của học máy sử dụng mạng neural nhiều lớp để học đặc trưng từ dữ liệu.
+bleu là gì,BLEU là chỉ số đánh giá mức độ giống nhau giữa câu trả lời sinh ra và câu trả lời tham chiếu.
+rouge là gì,ROUGE là chỉ số đánh giá mức độ trùng lặp nội dung giữa câu trả lời sinh ra và câu trả lời chuẩn.
+dataset dùng để làm gì,Dataset được dùng để huấn luyện và đánh giá khả năng trả lời của chatbot.
+bạn có lưu lịch sử không,"Có, hệ thống có thể lưu lịch sử câu hỏi và câu trả lời bằng SQLite."
+tôi muốn đổi trả hàng,Bạn vui lòng cung cấp mã đơn hàng để được hỗ trợ đổi trả.
+shop có giao hàng không,"Dạ có, shop hỗ trợ giao hàng toàn quốc."
+shop có giao hàng toàn quốc không,"Dạ có, shop hỗ trợ giao hàng toàn quốc."
+thời gian giao hàng bao lâu,Thời gian giao hàng thường từ 2 đến 5 ngày tùy khu vực.
+tôi muốn thanh toán bằng tiền mặt,Bạn có thể chọn hình thức thanh toán khi nhận hàng nếu hệ thống hỗ trợ.
+sản phẩm có bảo hành không,Dạ sản phẩm được bảo hành theo chính sách của cửa hàng.
+tôi muốn liên hệ chăm sóc khách hàng,"Bạn có thể cung cấp thông tin cần hỗ trợ, hệ thống sẽ ghi nhận và phản hồi."
+cảm ơn,Cảm ơn bạn đã sử dụng chatbot. Chúc bạn một ngày tốt lành.

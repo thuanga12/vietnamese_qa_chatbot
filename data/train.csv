@@ -1,0 +1,15 @@
+﻿question,answer
+bạn có lưu lịch sử không,"Có, hệ thống có thể lưu lịch sử câu hỏi và câu trả lời bằng SQLite."
+bạn là ai,Mình là chatbot hỏi đáp tiếng Việt sử dụng mô hình Transformer.
+tôi muốn liên hệ chăm sóc khách hàng,"Bạn có thể cung cấp thông tin cần hỗ trợ, hệ thống sẽ ghi nhận và phản hồi."
+tôi muốn thanh toán bằng tiền mặt,Bạn có thể chọn hình thức thanh toán khi nhận hàng nếu hệ thống hỗ trợ.
+shop có giao hàng không,"Dạ có, shop hỗ trợ giao hàng toàn quốc."
+hello,"Xin chào, mình có thể giúp gì cho bạn?"
+rouge là gì,ROUGE là chỉ số đánh giá mức độ trùng lặp nội dung giữa câu trả lời sinh ra và câu trả lời chuẩn.
+cảm ơn,Cảm ơn bạn đã sử dụng chatbot. Chúc bạn một ngày tốt lành.
+chatbot này dùng mô hình gì,Chatbot này sử dụng mô hình ViT5/T5 đã được fine-tune trên dữ liệu hội thoại tiếng Việt.
+tôi muốn đổi trả hàng,Bạn vui lòng cung cấp mã đơn hàng để được hỗ trợ đổi trả.
+học sâu là gì,Học sâu là một nhánh của học máy sử dụng mạng neural nhiều lớp để học đặc trưng từ dữ liệu.
+dataset dùng để làm gì,Dataset được dùng để huấn luyện và đánh giá khả năng trả lời của chatbot.
+shop có giao hàng toàn quốc không,"Dạ có, shop hỗ trợ giao hàng toàn quốc."
+fine-tuning là gì,Fine-tuning là quá trình huấn luyện tiếp một mô hình đã học trước trên dữ liệu cụ thể.

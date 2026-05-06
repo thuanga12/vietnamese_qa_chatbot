@@ -1,0 +1,28 @@
+venv/
+__pycache__/
+*.pyc
+
+# Model files có thể rất nặng, không nên push nếu repo thường
+model/checkpoints/
+model/tuning_C1/
+model/tuning_C2/
+model/tuning_C3/
+
+# Nếu model best quá nặng thì cũng không push
+model/best_vit5_chatbot/
+
+# Database local
+chat_history.db
+
+# Logs
+results/logs/
+results/logs_C1/
+results/logs_C2/
+results/logs_C3/
+
+# Streamlit cache
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
